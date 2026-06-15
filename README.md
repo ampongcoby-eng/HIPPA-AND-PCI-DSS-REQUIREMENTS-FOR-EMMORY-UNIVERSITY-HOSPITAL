@@ -4,7 +4,7 @@
 ![Platform](https://img.shields.io/badge/Platform-AWS%20PaaS-orange?logo=amazon-aws)
 ![Compliance](https://img.shields.io/badge/Compliance-HIPAA%20%7C%20PCI--DSS-blue)
 ![Environment](https://img.shields.io/badge/Industry-Healthcare-red)
-
+Effective date: March 2025
 ## 📋 Project Overview
 Emmory University Hospital is acquiring **EMPASS**, an AWS Platform as a Service (PaaS) solution [cite: 43]. The hospital will develop a web-based application integrated with a backend database hosted on the AWS cloud platform [cite: 44]. 
 
